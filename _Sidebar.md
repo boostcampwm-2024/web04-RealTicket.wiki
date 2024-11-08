@@ -1,1 +1,3 @@
-[그라운드 룰](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%8C%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+[🌳그라운드 룰](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%8C%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+[👨‍⚖️ 컨벤션](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%91%A8%E2%80%8D%E2%9A%96%EF%B8%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)
+[🤓GIT Branch전략](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%A4%93GIT-Branch%EC%A0%84%EB%9E%B5)

@@ -7,6 +7,7 @@ Team
 🤓[GIT Branch전략](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%A4%93GIT-Branch%EC%A0%84%EB%9E%B5)   
 
 회의록   
+🤝[10/28 회의록](https://chestnut-sense-efd.notion.site/24-10-28-12d313ed69ba80ff8abefe896d8a95a0?pvs=4)   
 🤝[11/8 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241108-%ED%9A%8C%EC%9D%98%EB%A1%9D)</br>   
 🤝[11/11 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241111-%ED%9A%8C%EC%9D%98%EB%A1%9D)</br>   
 🤝[11/12 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241112-%ED%9A%8C%EC%9D%98%EB%A1%9D)   

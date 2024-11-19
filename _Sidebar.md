@@ -15,7 +15,7 @@ Team
 🤝[11/5 회의록](https://www.notion.so/24-11-05-f936388b3ea94865b34d61db59f343c4?pvs=4)   
 🤝[11/6 회의록](https://www.notion.so/24-11-06-6c365f4f1f11428188fd606a79f34116?pvs=4)   
 🤝[11/7 회의록](https://www.notion.so/24-11-07-136313ed69ba80aa8c29d236eb52bffb?pvs=4)   
-🤝[11/8 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241108-%ED%9A%8C%EC%9D%98%EB%A1%9D)</br>   
+🤝[11/8 회의록 및 회고](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241108-%ED%9A%8C%EC%9D%98%EB%A1%9D)</br>   
 🤝[11/11 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241111-%ED%9A%8C%EC%9D%98%EB%A1%9D)</br>   
 🤝[11/12 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241112-%ED%9A%8C%EC%9D%98%EB%A1%9D)   
 🤝[11/13 회의록](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/241113-%ED%9A%8C%EC%9D%98%EB%A1%9D)   

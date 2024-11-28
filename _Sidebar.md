@@ -27,4 +27,6 @@ Team
 🤝[11/21 회의록](https://www.notion.so/24-11-21-145313ed69ba809cbe4fd8bbc2c62ecb?pvs=4)  
 🤝[11/22 회의록](https://www.notion.so/24-11-22-8f100bc0c64943218e937136f765357a?pvs=4)     
 🤝[11/25 회의록](https://www.notion.so/2024-11-25-149313ed69ba805d9a86e2db69c233fc?pvs=4)  
-🤝[11/26 회의록](https://www.notion.so/24-11-26-de983a21c1d747cd9f205b6c2583a27a?pvs=4)       
+🤝[11/26 회의록](https://www.notion.so/24-11-26-de983a21c1d747cd9f205b6c2583a27a?pvs=4)
+🤝[11/27 회의록](https://www.notion.so/24-11-27-faecb27443ea4fd38ce2e83950f19f29?pvs=4)  
+🤝[11/28 회의록](https://www.notion.so/24-11-28-8ecf130debe64127876dc22f0ea292b9?pvs=4)   

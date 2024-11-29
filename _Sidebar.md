@@ -30,3 +30,4 @@ Team
 🤝[11/26 회의록](https://www.notion.so/24-11-26-de983a21c1d747cd9f205b6c2583a27a?pvs=4)   
 🤝[11/27 회의록](https://www.notion.so/24-11-27-faecb27443ea4fd38ce2e83950f19f29?pvs=4)  
 🤝[11/28 회의록](https://www.notion.so/24-11-28-8ecf130debe64127876dc22f0ea292b9?pvs=4)   
+🤝[11/29 회의록](https://www.notion.so/2024-11-29-14d313ed69ba8080888ed144cf909cae?pvs=4)  

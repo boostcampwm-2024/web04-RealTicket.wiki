@@ -6,6 +6,21 @@ Team
 👨‍⚖️[ 컨벤션](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%91%A8%E2%80%8D%E2%9A%96%EF%B8%8F-%EC%BB%A8%EB%B2%A4%EC%85%98)   
 🤓[GIT Branch전략](https://github.com/boostcampwm-2024/web04-RealTicket/wiki/%F0%9F%A4%93GIT-Branch%EC%A0%84%EB%9E%B5)   
 
+Project   
+👨‍🔧[개발 Feature](https://www.notion.so/Feature-136313ed69ba80d8af58f7aeba62fd78?pvs=4)    
+💽[DB설계](https://www.notion.so/DB-12f313ed69ba80a18c68ddc7fc25231b?pvs=4)   
+⌨️[기술공유](https://www.notion.so/bbc83e113ee64743b7d383a3d59ab3fb?v=edcb7dacbf0047a4ad47bdf08d5a6fb8&pvs=4)   
+🎨[Figma 디자인](https://www.figma.com/design/hllNllYDuOwhph6f3hlBdo/Untitled?node-id=79-273&node-type=section&t=ccZNeOPEX5V2SHi1-0)   
+🦾[아키텍쳐 설계](https://www.notion.so/e1686b1388a74f44b7423ef77690fcbd?pvs=4)   
+
+데모자료   
+1️⃣[Week1](https://www.notion.so/Week1-0a42ce0ad2e54a6ea93f0702f7d7f6b2?pvs=4)   
+2️⃣[Week2](https://www.notion.so/Week2-c825573492de4305a9785256cfe7863c?pvs=4)   
+3️⃣[Week3](https://www.notion.so/Week3-6758b97e1a70485da42cf38161567dc0?pvs=4)   
+4️⃣[Week4](https://www.notion.so/Week4-11a39133388b44c4be12ed6b8e227c27?pvs=4)   
+5️⃣[Week5](https://docs.google.com/presentation/d/1eyMOUbpkuOimWUCOmHJU1QEuf15AvLFBaIHKJkrrhh0/edit?userstoinvite=qkdl60%40gmail.com&sharingaction=manageaccess&role=writer#slide=id.g31a3c846c2a_1_4)    
+
+
 회의록   
 🤝[10/28 회의록](https://www.notion.so/24-10-28-12d313ed69ba80ff8abefe896d8a95a0?pvs=4)   
 🤝[10/29 회의록](https://www.notion.so/24-10-29-12d313ed69ba80c68b19ca40bc88c649?pvs=4)   

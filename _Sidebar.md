@@ -13,15 +13,19 @@ Project
 🎨[Figma 디자인](https://www.figma.com/design/hllNllYDuOwhph6f3hlBdo/Untitled?node-id=79-273&node-type=section&t=ccZNeOPEX5V2SHi1-0)   
 🦾[아키텍쳐 설계](https://www.notion.so/e1686b1388a74f44b7423ef77690fcbd?pvs=4)   
 
-데모자료   
+<details>
+<summary> 📢데모자료</summary>   
 1️⃣[Week1](https://www.notion.so/Week1-0a42ce0ad2e54a6ea93f0702f7d7f6b2?pvs=4)   
 2️⃣[Week2](https://www.notion.so/Week2-c825573492de4305a9785256cfe7863c?pvs=4)   
 3️⃣[Week3](https://www.notion.so/Week3-6758b97e1a70485da42cf38161567dc0?pvs=4)   
 4️⃣[Week4](https://www.notion.so/Week4-11a39133388b44c4be12ed6b8e227c27?pvs=4)   
 5️⃣[Week5](https://docs.google.com/presentation/d/1eyMOUbpkuOimWUCOmHJU1QEuf15AvLFBaIHKJkrrhh0/edit?userstoinvite=qkdl60%40gmail.com&sharingaction=manageaccess&role=writer#slide=id.g31a3c846c2a_1_4)    
+</details>
 
 
-회의록   
+<details >
+<summary>🧑‍🤝‍🧑회의록</summary>
+   
 🤝[10/28 회의록](https://www.notion.so/24-10-28-12d313ed69ba80ff8abefe896d8a95a0?pvs=4)   
 🤝[10/29 회의록](https://www.notion.so/24-10-29-12d313ed69ba80c68b19ca40bc88c649?pvs=4)   
 🤝[10/30 회의록](https://www.notion.so/24-10-30-0ed354e5cb244ce29fdc342fb9c70a16?pvs=4)   
@@ -46,3 +50,4 @@ Project
 🤝[11/27 회의록](https://www.notion.so/24-11-27-faecb27443ea4fd38ce2e83950f19f29?pvs=4)  
 🤝[11/28 회의록](https://www.notion.so/24-11-28-8ecf130debe64127876dc22f0ea292b9?pvs=4)   
 🤝[11/29 회의록](https://www.notion.so/2024-11-29-14d313ed69ba8080888ed144cf909cae?pvs=4)  
+</details>

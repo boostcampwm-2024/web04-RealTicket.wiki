@@ -13,7 +13,7 @@ Project
 🎨[Figma 디자인](https://www.figma.com/design/hllNllYDuOwhph6f3hlBdo/Untitled?node-id=79-273&node-type=section&t=ccZNeOPEX5V2SHi1-0)   
 🦾[아키텍쳐 설계](https://www.notion.so/e1686b1388a74f44b7423ef77690fcbd?pvs=4)   
 
-데모자료
+데모자료   
 1️⃣[Week1](https://www.notion.so/Week1-0a42ce0ad2e54a6ea93f0702f7d7f6b2?pvs=4)   
 2️⃣[Week2](https://www.notion.so/Week2-c825573492de4305a9785256cfe7863c?pvs=4)   
 3️⃣[Week3](https://www.notion.so/Week3-6758b97e1a70485da42cf38161567dc0?pvs=4)   
